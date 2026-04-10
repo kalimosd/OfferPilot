@@ -189,3 +189,22 @@ python3 skill-pack/scripts/scan_portals.py --dry-run
 欢迎反馈、提 issue 和 PR。
 
 如果你想改进工作流、测试输出质量、或者提产品方向建议 — 开个 issue 或发起讨论。
+
+
+---
+
+<div align="center">
+
+Work matters. After school ends, it quietly takes over most of your waking hours — that's just how it is.
+
+But work isn't everything. You weren't put on this earth to optimize bullet points.
+
+You did real things. You solved real problems. You stayed late, shipped on time, cleaned up someone else's mess, and nobody wrote it down properly — least of all you.
+
+This project won't change your life. But if it helps one person stop underselling themselves, stop copy-pasting the same generic resume into the void, and actually land an interview they deserve —
+
+that's enough.
+
+Go get the offer. Then close the laptop and live.
+
+</div>
