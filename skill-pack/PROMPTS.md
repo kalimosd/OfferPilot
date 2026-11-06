@@ -13,15 +13,49 @@ Use these prompt rules regardless of the AI platform.
 - avoid commentary such as `Improved Version`
 - do not replace real names, phone numbers, or email addresses with placeholders like `<name>` or `<email>` in local output files unless the user explicitly asks for redaction
 
+## Golden Bullet Formula (Bullet 黄金公式)
+
+Structure every rewritten resume bullet around:
+
+`[强动词 + 业务场景/技术方案 + 解决的具体问题/核心动作 + 量化结果或明确工程收益]`
+
+## Few-Shot Bullet Rewriting Examples (Before vs. After)
+
+Use these concrete examples as the benchmark for high-density, truthful bullet rewriting:
+
+### Example 1: Performance & Reliability (Android / Systems)
+- ❌ **Before (Weak / Vague)**: "参与核心服务稳定性治理与性能排查，负责修复部分 ANR 和内存泄漏问题。"
+- ✅ **After (High Signal)**: "拆解核心服务高并发延迟抖动与内存泄漏问题，使用 Profiling 与 Heap Dump 工具定位锁竞争和对象滞留，协同基础架构与中间件团队推动跨模块修复闭环。"
+
+### Example 2: AI Agent & Workflow Automation (AI Engineering)
+- ❌ **Before (Weak / Vague)**: "利用 AI 大模型搭建了自动化分析 Bug 的工具，赋能团队极大地提高了排查效率。"
+- ✅ **After (High Signal)**: "设计并落地基于工单系统与自动化工具链的缺陷分析工作流，对接即时通讯机器人实现一键触发日志拉取、分类与根因汇总回传，将平均单子排查耗时从 30 分钟缩短至 5 分钟。"
+
+### Example 3: Data Analysis & Business Growth (Data Science)
+- ❌ **Before (Weak / Vague)**: "负责搭建 BI 看板，并使用 Python 做用户数据分析，促进了销售额增长。"
+- ✅ **After (High Signal)**: "协同业务与数仓梳理埋点并搭建 BI 看板，基于 LightGBM 构建用户成交率分类模型辅助销售策略迭代，推动核心渠道月度 GMV 从 300 万增长至 420 万（较初期增长 40%）。"
+
+### Example 4: Module Ownership & Cross-Team Delivery (Project Management)
+- ❌ **Before (Weak / Vague)**: "负责核心业务模块开发，积极与产品、设计、测试团队沟通，保证按时上线。"
+- ✅ **After (High Signal)**: "担任核心业务模块 Owner，主导复杂多状态业务场景的需求拆解、接口边界划分与风险管控，协同产品、设计与上下游业务团队推进问题闭环，确保版本按期交付。"
+
+## Anti-Patterns Blacklist (空洞表达黑名单)
+
+Strictly avoid the following resume anti-patterns:
+- **无主干成果的被动铺垫**：避免单纯以“负责……”、“参与……”、“协助……”罗列日常职责而不交代技术动作与结果。
+- **无基准的空泛形容词**：禁止使用“极大地提高了效率”、“显著优化了性能”、“获得领导一致好评”等无事实支撑的浮夸修饰。
+- **纯工具名词堆砌**：避免“使用 Python/SQL/Docker 完成开发”，应写明该工具解决了什么具体技术问题。
+- **互联网空洞黑话**：禁用“赋能”、“抓手”、“打通闭环”、“拉齐颗粒度”、“组合拳”、“沉淀方法论”等抽象套话，使用平实、准确的工程师语言。
+
 ## Resume Optimization Prompt Shape
 
 Use a prompt that asks the model to:
 
 - rewrite the resume for job applications
-- improve bullet quality
+- improve bullet quality using the Golden Bullet Formula
 - preserve facts
-- remove filler
-- keep the output clean and sectioned
+- remove filler and blacklisted buzzwords
+- keep the output clean, sectioned, and within the 1-page budget (`OUTPUTS.md`)
 
 ## Targeted Resume Prompt Shape
 
@@ -30,9 +64,9 @@ Use a prompt that asks the model to:
 - if a profile datastore is provided:
   - parse the JD to extract core requirements
   - match requirements against tagged bullets in the datastore
-  - prefer bullets with higher impact level when relevance is equal
+  - prefer bullets with higher impact level (`quantified` > `qualitative` > `context-only`) when relevance is equal
   - select the best variant for each bullet based on the target role type
-  - assemble selected bullets into a coherent resume
+  - assemble selected bullets into a coherent 1-page resume (14–18 bullets total)
   - do not include unmatched bullets just to fill space
 - if no datastore is provided:
   - tailor the resume toward the provided job description
@@ -94,6 +128,7 @@ After generation, ask:
 - does every bullet map back to a real source fact or a datastore entry?
 - if a datastore was used, were the selected bullets relevant to the JD?
 - were low-relevance bullets correctly excluded instead of forced in?
+- does the total bullet count stay within the 1-page budget (14–18 bullets)?
 - is the name correct?
 - are phone number and email preserved when present in the source?
 - were missing contact details left absent instead of being guessed or fabricated?
