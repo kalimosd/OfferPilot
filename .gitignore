@@ -12,6 +12,6 @@ profile_store.yaml
 outputs/
 jds/
 /data/
-assets/web/frontend/.next/
+assets/
 web/frontend/.next/
 web/frontend/node_modules/

@@ -37,12 +37,7 @@ title_filter:
     - "8年以上"
     - "七年"
     - "十年"
-    # 排除城市
-    - "北京"
-    - "Beijing"
-    - "西安"
-    - "长沙"
-    - "武汉"
+    # 按需添加想排除的城市或关键词
   seniority_boost:
     - "高级"
     - "资深"
@@ -215,6 +210,5 @@ search_queries:
     query: 'site:v2ex.com AI Agent OR LLM 工程师 招聘 社招'
     enabled: true
 
-# 地区过滤 — 排除北京/西安/长沙/武汉，其余都可以
-# 留空表示不过滤（在 negative 里已排除不想去的城市）
+# 地区过滤（可选，留空表示不过滤；也可按需填写偏好城市或在 negative 中排除）
 location_filter: []

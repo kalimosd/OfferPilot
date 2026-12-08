@@ -23,8 +23,8 @@ Structure every rewritten resume bullet around:
 
 Use these concrete examples as the benchmark for high-density, truthful bullet rewriting:
 
-### Example 1: Performance & Reliability (Android / Systems)
-- ❌ **Before (Weak / Vague)**: "参与核心服务稳定性治理与性能排查，负责修复部分 ANR 和内存泄漏问题。"
+### Example 1: Performance & Reliability (Backend / Systems)
+- ❌ **Before (Weak / Vague)**: "参与核心服务稳定性治理与性能排查，负责修复部分线上超时和内存泄漏问题。"
 - ✅ **After (High Signal)**: "拆解核心服务高并发延迟抖动与内存泄漏问题，使用 Profiling 与 Heap Dump 工具定位锁竞争和对象滞留，协同基础架构与中间件团队推动跨模块修复闭环。"
 
 ### Example 2: AI Agent & Workflow Automation (AI Engineering)

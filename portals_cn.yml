@@ -229,8 +229,8 @@ search_queries:
     enabled: true
 
   # === 细分方向搜索 ===
-  - name: Android 社招 — 南京上海
-    query: 'Android 开发工程师 社招 南京 OR 上海 OR 苏州 OR 杭州 2026'
+  - name: Android 社招 — 热门城市
+    query: 'Android 开发工程师 社招 北京 OR 上海 OR 深圳 OR 杭州 2026'
     enabled: true
   - name: 客户端性能优化
     query: '客户端 性能优化 工程师 社招 招聘'
@@ -245,7 +245,7 @@ search_queries:
     query: '端侧AI OR on-device AI 工程师 社招 招聘'
     enabled: true
   - name: AI Agent工程师
-    query: 'AI Agent 工程师 社招 招聘 上海 OR 杭州 OR 南京'
+    query: 'AI Agent 工程师 社招 招聘 北京 OR 上海 OR 深圳 OR 杭州'
     enabled: true
   - name: AI应用工程师
     query: 'AI应用工程师 OR 大模型应用工程师 社招 招聘'
@@ -260,14 +260,14 @@ search_queries:
     query: 'site:liepin.com AI工程师 OR AI应用 社招'
     enabled: true
 
-# 地区过滤（可选，留空则不过滤）
+# 地区过滤（可选，按需修改为你偏好的城市；留空则不过滤）
 location_filter:
-  - "南京"
-  - "Nanjing"
+  - "北京"
+  - "Beijing"
   - "上海"
   - "Shanghai"
-  - "苏州"
-  - "Suzhou"
+  - "深圳"
+  - "Shenzhen"
   - "杭州"
   - "Hangzhou"
 
@@ -280,11 +280,11 @@ liepin_queries:
       - "AI Agent"
       - "大模型应用"
       - "LLM应用"
-    cities: ["上海", "南京", "苏州", "杭州"]
+    cities: ["北京", "上海", "深圳", "杭州"]
     work_year_codes: ["3", "5"]
   - name: "Android 开发"
     keywords:
       - "Android"
       - "安卓开发"
-    cities: ["上海", "南京", "苏州", "杭州"]
+    cities: ["北京", "上海", "深圳", "杭州"]
     work_year_codes: ["3", "5"]

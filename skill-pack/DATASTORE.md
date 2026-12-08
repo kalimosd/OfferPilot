@@ -118,7 +118,7 @@ projects:
   - name: "AutoTriage — 自动化缺陷分析工作流"
     category: "ai-engineering"
     bullets:
-      - text: "配置 Jira + Playwright MCP，根据 bug 标题自动分类..."
+      - text: "配置工单系统与自动化工具链，根据缺陷标题自动分类..."
         ...
 ```
 
